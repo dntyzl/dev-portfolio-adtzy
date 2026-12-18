@@ -1,6 +1,17 @@
 {
     "experiences": [
         {
+            "title": "Software Programmer at GAMAFORCE UGM",
+            "subtitle": "Gadjah Mada Flying Object Research Center",
+            "workType": "Teammate Intership",
+            "workDescription": [
+                "Contributed to the development of a web-based Ground Control Station (GCS) for UAVs using React.js, Node.js, and Python, enabling real-time telemetry monitoring and aircraft data visualization."
+            ],
+            "dateText": "02/11/2026 – 24/11/2026",
+            "buttonText": "View Documentation",
+            "buttonUrl": "https://drive.google.com/file/d/14bzpgylNle_I3X8d8MpEpAALUTaC7YRs/view?usp=sharing"
+        }, 
+        {
             "title": "Junior Technical Support Data Center",
             "subtitle": "Badan Nasional Sertifikasi Profesi (BNSP)",
             "workType": "Professional Certification",
