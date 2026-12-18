@@ -58,6 +58,18 @@
             "dateText": "05/08/2025",
             "buttonText": "View Certificate",
             "buttonUrl": "https://drive.google.com/file/d/1VqPdN9OdnhhOJ__yWKgKxiB2qC-EB57Q/view?usp=sharing"
+        },
+        {
+            "title": "Instagram UI Design Prototype",
+            "subtitle": "FIGMA",
+            "workType": "UI/UX Design",
+            "workDescription": [
+                "Designed an Instagram-inspired user interface using Figma.",
+                "Created interactive prototypes and explored UI layouts, components, and navigation flows."
+            ],
+            "dateText": "16/02/2025",
+            "buttonText": "View Design",
+            "buttonUrl": "https://www.figma.com/design/GAKPmhpPTH04lPl8iRyGi6/Instatgram-Display-ea?node-id=9-19&t=YQjdRY2rjadbYiuh-1"
         }
     ]
 }
